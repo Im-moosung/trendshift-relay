@@ -1,13 +1,61 @@
 {
-  "generated_at": "2026-12-01T23:50:01.181368+00:00",
-  "generated_at_kst": "2026-12-02 08:50:01",
+  "generated_at": "2026-12-02T23:50:00.702155+00:00",
+  "generated_at_kst": "2026-12-03 08:50:00",
   "source": "trendshift.io (scraped from SSR payload)",
   "huggingface": {
     "models": [
       {
+        "id": "Amazon-FMR/Ergo",
+        "likes": 1586,
+        "downloads": 3035,
+        "pipeline_tag": "text-generation",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "ergo",
+          "text-generation",
+          "conversational",
+          "moe",
+          "coding",
+          "en",
+          "base_model:Amazon-FMR/Ergo-bf16",
+          "base_model:quantized:Amazon-FMR/Ergo-bf16",
+          "license:other",
+          "eval-results"
+        ],
+        "mac_ready": false,
+        "gated": false,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "status": "same",
+        "likes_delta": 983
+      },
+      {
+        "id": "baidu/Unlimited-SVG",
+        "likes": 1325,
+        "downloads": 5610,
+        "pipeline_tag": "image-text-to-text",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_vl_v2",
+          "feature-extraction",
+          "baidu",
+          "vision-language",
+          "image-text-to-text",
+          "custom_code",
+          "license:mit",
+          "region:us"
+        ],
+        "mac_ready": false,
+        "gated": false,
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "status": "same",
+        "likes_delta": 557
+      },
+      {
         "id": "thinkingmachines/Inkling-2-Mini",
-        "likes": 7154,
-        "downloads": 264829,
+        "likes": 3890,
+        "downloads": 286752,
         "pipeline_tag": "image-text-to-text",
         "tags": [
           "transformers",
@@ -27,12 +75,12 @@
         "gated": false,
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "status": "same",
-        "likes_delta": 215
+        "likes_delta": -3264
       },
       {
         "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-        "likes": 1138,
-        "downloads": 793413,
+        "likes": 1073,
+        "downloads": 881090,
         "pipeline_tag": "text-generation",
         "tags": [
           "llama.cpp",
@@ -52,78 +100,12 @@
         "gated": false,
         "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "status": "same",
-        "likes_delta": 138
-      },
-      {
-        "id": "baidu/Unlimited-SVG",
-        "likes": 768,
-        "downloads": 206,
-        "pipeline_tag": "image-text-to-text",
-        "tags": [
-          "transformers",
-          "safetensors",
-          "deepseek_vl_v2",
-          "feature-extraction",
-          "baidu",
-          "vision-language",
-          "image-text-to-text",
-          "custom_code",
-          "license:mit",
-          "region:us"
-        ],
-        "mac_ready": false,
-        "gated": false,
-        "url": "https://huggingface.co/baidu/Unlimited-SVG",
-        "status": "new",
-        "likes_delta": null
-      },
-      {
-        "id": "Amazon-FMR/Ergo",
-        "likes": 603,
-        "downloads": 41,
-        "pipeline_tag": "text-generation",
-        "tags": [
-          "transformers",
-          "safetensors",
-          "ergo",
-          "text-generation",
-          "conversational",
-          "moe",
-          "coding",
-          "en",
-          "base_model:Amazon-FMR/Ergo-bf16",
-          "base_model:quantized:Amazon-FMR/Ergo-bf16",
-          "license:other",
-          "eval-results"
-        ],
-        "mac_ready": false,
-        "gated": false,
-        "url": "https://huggingface.co/Amazon-FMR/Ergo",
-        "status": "new",
-        "likes_delta": null
-      },
-      {
-        "id": "SulphurAI/Sulphur-3",
-        "likes": 1641,
-        "downloads": 1033077,
-        "pipeline_tag": null,
-        "tags": [
-          "minimax-h3",
-          "base_model:MiniMaxAI/MiniMax-H3",
-          "base_model:finetune:MiniMaxAI/MiniMax-H3",
-          "license:other",
-          "region:us"
-        ],
-        "mac_ready": false,
-        "gated": false,
-        "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-        "status": "same",
-        "likes_delta": 66
+        "likes_delta": -65
       },
       {
         "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-        "likes": 603,
-        "downloads": 4002,
+        "likes": 560,
+        "downloads": 5452,
         "pipeline_tag": "image-to-image",
         "tags": [
           "diffusers",
@@ -140,86 +122,30 @@
         "gated": false,
         "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
         "status": "same",
-        "likes_delta": 93
+        "likes_delta": -43
       },
       {
-        "id": "ibm-granite/granite-docling-v2-2b",
-        "likes": 271,
-        "downloads": 602,
-        "pipeline_tag": "image-text-to-text",
+        "id": "SulphurAI/Sulphur-3",
+        "likes": 1339,
+        "downloads": 1105896,
+        "pipeline_tag": null,
         "tags": [
-          "transformers",
-          "safetensors",
-          "granite_docling",
-          "image-text-to-text",
-          "granite",
-          "docling",
-          "doclang",
-          "ocr",
-          "document-parsing",
-          "document-conversion",
-          "layout-analysis",
-          "table-recognition"
-        ],
-        "mac_ready": true,
-        "gated": false,
-        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-        "status": "new",
-        "likes_delta": null
-      },
-      {
-        "id": "unsloth/Inkling-2-Mini-GGUF",
-        "likes": 1892,
-        "downloads": 4564134,
-        "pipeline_tag": "image-text-to-text",
-        "tags": [
-          "gguf",
-          "conversational",
-          "image-text-to-text",
-          "moe",
-          "unsloth",
-          "base_model:thinkingmachines/Inkling-2-Mini",
-          "base_model:quantized:thinkingmachines/Inkling-2-Mini",
-          "license:apache-2.0",
-          "endpoints_compatible",
-          "region:us",
-          "imatrix"
-        ],
-        "mac_ready": true,
-        "gated": false,
-        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-        "status": "same",
-        "likes_delta": 71
-      },
-      {
-        "id": "mistralai/Mistral-Multimodal-Embed-1B",
-        "likes": 245,
-        "downloads": 932,
-        "pipeline_tag": "feature-extraction",
-        "tags": [
-          "transformers",
-          "safetensors",
-          "mistral_contrastive",
-          "video-text-retrieval",
-          "text-to-video-retrieval",
-          "image-text-retrieval",
-          "zero-shot-classification",
-          "contrastive",
-          "embeddings",
-          "multilingual",
-          "custom_code",
-          "sentence-transformers"
+          "minimax-h3",
+          "base_model:MiniMaxAI/MiniMax-H3",
+          "base_model:finetune:MiniMaxAI/MiniMax-H3",
+          "license:other",
+          "region:us"
         ],
         "mac_ready": false,
         "gated": false,
-        "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
-        "status": "new",
-        "likes_delta": null
+        "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+        "status": "same",
+        "likes_delta": -302
       },
       {
         "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-        "likes": 543,
-        "downloads": 201798,
+        "likes": 459,
+        "downloads": 230289,
         "pipeline_tag": "text-generation",
         "tags": [
           "gguf",
@@ -239,13 +165,87 @@
         "gated": false,
         "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
         "status": "same",
+        "likes_delta": -84
+      },
+      {
+        "id": "Lightricks/LTX-2.5",
+        "likes": 13776,
+        "downloads": 3059203,
+        "pipeline_tag": "image-to-video",
+        "tags": [
+          "diffusion-single-file",
+          "image-to-video",
+          "text-to-video",
+          "video-to-video",
+          "image-text-to-video",
+          "audio-to-video",
+          "text-to-audio",
+          "video-to-audio",
+          "audio-to-audio",
+          "text-to-audio-video",
+          "image-to-audio-video",
+          "image-text-to-audio-video"
+        ],
+        "mac_ready": false,
+        "gated": false,
+        "url": "https://huggingface.co/Lightricks/LTX-2.5",
+        "status": "new",
+        "likes_delta": null
+      },
+      {
+        "id": "unsloth/Inkling-2-Mini-GGUF",
+        "likes": 1704,
+        "downloads": 4862336,
+        "pipeline_tag": "image-text-to-text",
+        "tags": [
+          "gguf",
+          "conversational",
+          "image-text-to-text",
+          "moe",
+          "unsloth",
+          "base_model:thinkingmachines/Inkling-2-Mini",
+          "base_model:quantized:thinkingmachines/Inkling-2-Mini",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us",
+          "imatrix"
+        ],
+        "mac_ready": true,
+        "gated": false,
+        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+        "status": "same",
+        "likes_delta": -188
+      },
+      {
+        "id": "ibm-granite/granite-docling-v2-2b",
+        "likes": 328,
+        "downloads": 3088,
+        "pipeline_tag": "image-text-to-text",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "granite_docling",
+          "image-text-to-text",
+          "granite",
+          "docling",
+          "doclang",
+          "ocr",
+          "document-parsing",
+          "document-conversion",
+          "layout-analysis",
+          "table-recognition"
+        ],
+        "mac_ready": true,
+        "gated": false,
+        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+        "status": "same",
         "likes_delta": 57
       }
     ],
     "spaces": [
       {
         "id": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-        "likes": 199,
+        "likes": 230,
         "downloads": null,
         "pipeline_tag": null,
         "tags": [
@@ -257,11 +257,11 @@
         "gated": false,
         "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
         "status": "same",
-        "likes_delta": 20
+        "likes_delta": 31
       },
       {
         "id": "dlouapre/looped-transformers",
-        "likes": 121,
+        "likes": 140,
         "downloads": null,
         "pipeline_tag": null,
         "tags": [
@@ -273,11 +273,11 @@
         "gated": false,
         "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
         "status": "same",
-        "likes_delta": 17
+        "likes_delta": 19
       },
       {
         "id": "MiniMaxAI/minimax-h3-image",
-        "likes": 445,
+        "likes": 430,
         "downloads": null,
         "pipeline_tag": null,
         "tags": [
@@ -288,11 +288,11 @@
         "gated": false,
         "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
         "status": "same",
-        "likes_delta": 19
+        "likes_delta": -15
       },
       {
         "id": "hugging-apps/bfs-best-face-swap",
-        "likes": 1183,
+        "likes": 1044,
         "downloads": null,
         "pipeline_tag": null,
         "tags": [
@@ -304,11 +304,11 @@
         "gated": false,
         "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
         "status": "same",
-        "likes_delta": 14
+        "likes_delta": -139
       },
       {
-        "id": "waitinghere/Krea2T-Revamped",
-        "likes": 259,
+        "id": "baidu/Unlimited-SVG",
+        "likes": 78,
         "downloads": null,
         "pipeline_tag": null,
         "tags": [
@@ -317,13 +317,13 @@
         ],
         "mac_ready": false,
         "gated": false,
-        "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
+        "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
         "status": "new",
         "likes_delta": null
       },
       {
-        "id": "Lakonik/pi-H3",
-        "likes": 239,
+        "id": "google/cellgemma",
+        "likes": 72,
         "downloads": null,
         "pipeline_tag": null,
         "tags": [
@@ -332,7 +332,7 @@
         ],
         "mac_ready": false,
         "gated": false,
-        "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
+        "url": "https://huggingface.co/spaces/google/cellgemma",
         "status": "new",
         "likes_delta": null
       }
@@ -340,8 +340,8 @@
     "datasets": [
       {
         "id": "Vyber07/cyber-security",
-        "likes": 2580,
-        "downloads": 131126,
+        "likes": 2377,
+        "downloads": 136441,
         "pipeline_tag": null,
         "tags": [
           "task_categories:text-generation",
@@ -361,12 +361,12 @@
         "gated": true,
         "url": "https://huggingface.co/datasets/Vyber07/cyber-security",
         "status": "same",
-        "likes_delta": 92
+        "likes_delta": -203
       },
       {
         "id": "nvidia/simready-assets",
-        "likes": 2029,
-        "downloads": 1027338,
+        "likes": 1822,
+        "downloads": 1197359,
         "pipeline_tag": null,
         "tags": [
           "license:cc-by-4.0",
@@ -377,12 +377,12 @@
         "gated": false,
         "url": "https://huggingface.co/datasets/nvidia/simready-assets",
         "status": "same",
-        "likes_delta": 37
+        "likes_delta": -207
       },
       {
         "id": "google/physical-engineerings-last-exam",
-        "likes": 511,
-        "downloads": 639222,
+        "likes": 335,
+        "downloads": 644306,
         "pipeline_tag": null,
         "tags": [
           "benchmark:official",
@@ -402,12 +402,62 @@
         "gated": true,
         "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
         "status": "same",
-        "likes_delta": 37
+        "likes_delta": -176
+      },
+      {
+        "id": "harness-hub/UltraTerminal",
+        "likes": 82,
+        "downloads": 3391,
+        "pipeline_tag": null,
+        "tags": [
+          "language:en",
+          "license:other",
+          "size_categories:1K<n<10K",
+          "format:json",
+          "modality:text",
+          "library:datasets",
+          "library:pandas",
+          "library:polars",
+          "library:mlcroissant",
+          "library:harbor",
+          "library:openenv",
+          "region:us"
+        ],
+        "mac_ready": false,
+        "gated": false,
+        "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+        "status": "same",
+        "likes_delta": 5
+      },
+      {
+        "id": "liumindmind/Fable-Kawaii-3D-ThreeJS",
+        "likes": 79,
+        "downloads": 19691,
+        "pipeline_tag": null,
+        "tags": [
+          "task_categories:text-generation",
+          "language:en",
+          "language:zh",
+          "language:ja",
+          "license:mit",
+          "size_categories:1K<n<10K",
+          "format:json",
+          "modality:image",
+          "modality:text",
+          "modality:video",
+          "modality:3d",
+          "library:datasets"
+        ],
+        "mac_ready": false,
+        "gated": false,
+        "url": "https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS",
+        "status": "new",
+        "likes_delta": null
       },
       {
         "id": "Angais/pixel-art-atlas-1.4m",
-        "likes": 928,
-        "downloads": 87100,
+        "likes": 733,
+        "downloads": 88238,
         "pipeline_tag": null,
         "tags": [
           "task_categories:text-to-image",
@@ -427,57 +477,7 @@
         "gated": false,
         "url": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
         "status": "same",
-        "likes_delta": 34
-      },
-      {
-        "id": "harness-hub/UltraTerminal",
-        "likes": 77,
-        "downloads": 2664,
-        "pipeline_tag": null,
-        "tags": [
-          "language:en",
-          "license:other",
-          "size_categories:1K<n<10K",
-          "format:json",
-          "modality:text",
-          "library:datasets",
-          "library:pandas",
-          "library:polars",
-          "library:mlcroissant",
-          "library:harbor",
-          "library:openenv",
-          "region:us"
-        ],
-        "mac_ready": false,
-        "gated": false,
-        "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
-        "status": "new",
-        "likes_delta": null
-      },
-      {
-        "id": "ccore/ThreeJS-3D-Scenes-v2",
-        "likes": 277,
-        "downloads": 6495,
-        "pipeline_tag": null,
-        "tags": [
-          "task_categories:text-generation",
-          "language:en",
-          "license:mit",
-          "size_categories:1K<n<10K",
-          "format:parquet",
-          "modality:image",
-          "modality:text",
-          "modality:3d",
-          "library:datasets",
-          "library:pandas",
-          "library:polars",
-          "library:mlcroissant"
-        ],
-        "mac_ready": false,
-        "gated": false,
-        "url": "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2",
-        "status": "same",
-        "likes_delta": 26
+        "likes_delta": -195
       }
     ]
   },
@@ -485,8 +485,8 @@
     {
       "rank": 1,
       "full_name": "QuixiAI/nvdriver",
-      "stars": 3958,
-      "stars_gained": 2405,
+      "stars": 5606,
+      "stars_gained": 1560,
       "language": "Rust",
       "description": "",
       "social": [
@@ -494,49 +494,29 @@
         "x"
       ],
       "created_at": "2026-11-27T20:42:34Z",
-      "age_days": 4,
-      "score": 19490,
-      "suspect": false,
-      "suspect_reasons": [],
-      "rank_prev": 3,
-      "rank_delta": 2,
-      "status": "up",
-      "stars_delta": 2450
-    },
-    {
-      "rank": 2,
-      "full_name": "readmet3xt-lab/foxhound",
-      "stars": 2746,
-      "stars_gained": 1080,
-      "language": "Rust",
-      "description": "VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title.",
-      "social": [
-        "x"
-      ],
-      "created_at": "2026-11-26T21:26:45Z",
       "age_days": 5,
-      "score": 7645,
+      "score": 10356,
       "suspect": false,
       "suspect_reasons": [],
       "rank_prev": 1,
-      "rank_delta": -1,
-      "status": "down",
-      "stars_delta": 1116
+      "rank_delta": 0,
+      "status": "same",
+      "stars_delta": 1648
     },
     {
-      "rank": 3,
-      "full_name": "baidu/Unlimited-SVG",
-      "stars": 1212,
-      "stars_gained": 1217,
-      "language": "Python",
-      "description": "Unlimited SVG Works: Trace On â Projection of Visual Worlds into SVG-Anything",
+      "rank": 2,
+      "full_name": "laravel/rust",
+      "stars": 1799,
+      "stars_gained": 1261,
+      "language": "Rust",
+      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
       "social": [
         "hackernews",
         "x"
       ],
-      "created_at": "2026-11-25T03:33:15Z",
-      "age_days": 6,
-      "score": 7302,
+      "created_at": "2026-10-05T12:48:56Z",
+      "age_days": 58,
+      "score": 10205,
       "suspect": false,
       "suspect_reasons": [
         "하루 증가분이 총 스타의 절반 이상"
@@ -547,19 +527,18 @@
       "stars_delta": null
     },
     {
-      "rank": 4,
-      "full_name": "Alishahryar1/free-claude-code",
-      "stars": 75712,
-      "stars_gained": 870,
-      "language": "Python",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "rank": 3,
+      "full_name": "VoltAgent/awesome-design-md",
+      "stars": 131242,
+      "stars_gained": 1024,
+      "language": "",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "social": [
-        "reddit",
         "x"
       ],
-      "created_at": "2026-01-28T19:02:30Z",
-      "age_days": 307,
-      "score": 6998,
+      "created_at": "2026-03-31T16:37:01Z",
+      "age_days": 246,
+      "score": 8202,
       "suspect": false,
       "suspect_reasons": [],
       "rank_prev": null,
@@ -568,21 +547,44 @@
       "stars_delta": null
     },
     {
-      "rank": 5,
-      "full_name": "janestreet/agent_skills",
-      "stars": 13724,
-      "stars_gained": 1028,
-      "language": "",
-      "description": "Agent skills",
+      "rank": 4,
+      "full_name": "baidu/Unlimited-SVG",
+      "stars": 1999,
+      "stars_gained": 769,
+      "language": "Python",
+      "description": "Unlimited SVG Works: Trace On â Projection of Visual Worlds into SVG-Anything",
       "social": [
         "hackernews",
         "x"
       ],
-      "created_at": "2026-11-03T16:50:21Z",
-      "age_days": 28,
-      "score": 6424,
+      "created_at": "2026-11-25T03:33:15Z",
+      "age_days": 7,
+      "score": 6260,
       "suspect": false,
       "suspect_reasons": [],
+      "rank_prev": 3,
+      "rank_delta": -1,
+      "status": "down",
+      "stars_delta": 787
+    },
+    {
+      "rank": 5,
+      "full_name": "margelo/nitro-ui",
+      "stars": 1317,
+      "stars_gained": 755,
+      "language": "TypeScript",
+      "description": "Build native iOS and Android apps with React and TypeScript.",
+      "social": [
+        "hackernews",
+        "x"
+      ],
+      "created_at": "2026-09-16T18:33:39Z",
+      "age_days": 77,
+      "score": 6103,
+      "suspect": false,
+      "suspect_reasons": [
+        "하루 증가분이 총 스타의 절반 이상"
+      ],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
@@ -590,61 +592,57 @@
     },
     {
       "rank": 6,
-      "full_name": "biolend83/tubehaus",
-      "stars": 2194,
-      "stars_gained": 731,
-      "language": "JavaScript",
-      "description": "A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
-      "social": [
-        "hackernews",
-        "x"
-      ],
-      "created_at": "2026-10-18T10:02:50Z",
-      "age_days": 44,
-      "score": 5906,
-      "suspect": false,
-      "suspect_reasons": [],
-      "rank_prev": 18,
-      "rank_delta": 12,
-      "status": "up",
-      "stars_delta": 736
-    },
-    {
-      "rank": 7,
-      "full_name": "Xanerix/guoapp",
-      "stars": 4095,
-      "stars_gained": 649,
-      "language": "Dart",
-      "description": "Flutter å¤ç«¯ç¬ç«å½±è§åºç¨",
-      "social": [
-        "x"
-      ],
-      "created_at": "2026-10-02T11:23:34Z",
-      "age_days": 60,
-      "score": 5341,
-      "suspect": false,
-      "suspect_reasons": [],
-      "rank_prev": 4,
-      "rank_delta": -3,
-      "status": "down",
-      "stars_delta": 661
-    },
-    {
-      "rank": 8,
       "full_name": "lobomfz/VIctory-xmem",
-      "stars": 823,
-      "stars_gained": 658,
+      "stars": 1496,
+      "stars_gained": 620,
       "language": "Rust",
       "description": "",
       "social": [],
       "created_at": "2026-11-28T02:16:43Z",
-      "age_days": 3,
-      "score": 5318,
-      "suspect": true,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상",
-        "생성 3일 · 스타 823"
+      "age_days": 4,
+      "score": 5190,
+      "suspect": false,
+      "suspect_reasons": [],
+      "rank_prev": 8,
+      "rank_delta": 2,
+      "status": "up",
+      "stars_delta": 673
+    },
+    {
+      "rank": 7,
+      "full_name": "WhiteTowerAI/ohmygame",
+      "stars": 4747,
+      "stars_gained": 636,
+      "language": "TypeScript",
+      "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
+      "social": [
+        "x"
       ],
+      "created_at": "2026-08-11T02:24:24Z",
+      "age_days": 113,
+      "score": 5184,
+      "suspect": false,
+      "suspect_reasons": [],
+      "rank_prev": null,
+      "rank_delta": null,
+      "status": "new",
+      "stars_delta": null
+    },
+    {
+      "rank": 8,
+      "full_name": "dickwu/apple-design-skill",
+      "stars": 4786,
+      "stars_gained": 624,
+      "language": "JavaScript",
+      "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "social": [
+        "x"
+      ],
+      "created_at": "2026-02-27T21:02:01Z",
+      "age_days": 278,
+      "score": 5032,
+      "suspect": false,
+      "suspect_reasons": [],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
@@ -652,56 +650,59 @@
     },
     {
       "rank": 9,
-      "full_name": "stablyai/orca",
-      "stars": 149324,
-      "stars_gained": 2106,
+      "full_name": "l0ng-ai/openidea",
+      "stars": 11827,
+      "stars_gained": 608,
       "language": "TypeScript",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEAâstyle keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "social": [
-        "reddit",
+        "hackernews",
         "x"
       ],
-      "created_at": "2026-03-17T03:28:57Z",
-      "age_days": 259,
-      "score": 4991,
+      "created_at": "2026-10-21T12:23:14Z",
+      "age_days": 42,
+      "score": 5026,
       "suspect": false,
       "suspect_reasons": [],
-      "rank_prev": 8,
-      "rank_delta": -1,
-      "status": "down",
-      "stars_delta": 2130
+      "rank_prev": null,
+      "rank_delta": null,
+      "status": "new",
+      "stars_delta": null
     },
     {
       "rank": 10,
-      "full_name": "Dpro-at/Girru",
-      "stars": 1329,
-      "stars_gained": 617,
-      "language": "TypeScript",
-      "description": "Open-source AI desktop assistant â run local or remote LLMs with privacy-first design and zero setup required.",
-      "social": [],
-      "created_at": "2025-05-30T09:49:47Z",
-      "age_days": 550,
-      "score": 4936,
-      "suspect": false,
-      "suspect_reasons": [],
-      "rank_prev": 14,
-      "rank_delta": 4,
-      "status": "up",
-      "stars_delta": 644
-    },
-    {
-      "rank": 11,
-      "full_name": "elkar116/windows-gamepad-xinput-emulator",
-      "stars": 1398,
-      "stars_gained": 598,
-      "language": "C#",
-      "description": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput.",
+      "full_name": "ProjectLeonida/mandy",
+      "stars": 5142,
+      "stars_gained": 756,
+      "language": "Python",
+      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
       "social": [
         "x"
       ],
-      "created_at": "2026-11-29T10:57:52Z",
-      "age_days": 2,
-      "score": 4784,
+      "created_at": "2026-11-23T23:54:39Z",
+      "age_days": 8,
+      "score": 4902,
+      "suspect": false,
+      "suspect_reasons": [],
+      "rank_prev": null,
+      "rank_delta": null,
+      "status": "new",
+      "stars_delta": null
+    },
+    {
+      "rank": 11,
+      "full_name": "deepseek-ai/DeepInfer",
+      "stars": 27433,
+      "stars_gained": 587,
+      "language": "Python",
+      "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "social": [
+        "hackernews",
+        "x"
+      ],
+      "created_at": "2026-10-16T07:47:23Z",
+      "age_days": 47,
+      "score": 4832,
       "suspect": false,
       "suspect_reasons": [],
       "rank_prev": null,
@@ -711,17 +712,22 @@
     },
     {
       "rank": 12,
-      "full_name": "Rust517-hash/discord-client-customizer",
-      "stars": 1254,
-      "stars_gained": 591,
-      "language": "TypeScript",
-      "description": "Free open-source Discord mod for Windows with custom themes, plugins, addons and desktop app personalization.",
-      "social": [],
-      "created_at": "2026-11-29T12:10:54Z",
-      "age_days": 2,
-      "score": 4728,
-      "suspect": false,
-      "suspect_reasons": [],
+      "full_name": "paipiange/uncensored-nsfw-ai-zh",
+      "stars": 794,
+      "stars_gained": 572,
+      "language": "HTML",
+      "description": "æ å®¡æ¥ NSFW AI å¾åä¸è§é¢å·¥å·å¯¼èªï¼ç®ä½ä¸­ææ±åçï¼å« 54 æ¬¾å·¥å·ä¸ 8 æ¬¾ç²¾éæ¨¡åæç¨ï¼18+ï¼",
+      "social": [
+        "x"
+      ],
+      "created_at": "2026-12-01T11:45:03Z",
+      "age_days": 1,
+      "score": 4828,
+      "suspect": true,
+      "suspect_reasons": [
+        "하루 증가분이 총 스타의 절반 이상",
+        "생성 1일 · 스타 794"
+      ],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
@@ -729,37 +735,40 @@
     },
     {
       "rank": 13,
-      "full_name": "Luna44493/dwarf-fortress-tools",
-      "stars": 1380,
-      "stars_gained": 589,
-      "language": "C++",
-      "description": "Free open-source Dwarf Fortress toolkit for Windows with memory access, game automation, plugins, mods, and utility scripts.",
-      "social": [],
-      "created_at": "2026-11-29T10:08:11Z",
-      "age_days": 2,
-      "score": 4714,
+      "full_name": "stablyai/orca",
+      "stars": 151504,
+      "stars_gained": 2183,
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "social": [
+        "reddit",
+        "x"
+      ],
+      "created_at": "2026-03-17T03:28:57Z",
+      "age_days": 260,
+      "score": 4710,
       "suspect": false,
       "suspect_reasons": [],
-      "rank_prev": null,
-      "rank_delta": null,
-      "status": "new",
-      "stars_delta": null
+      "rank_prev": 9,
+      "rank_delta": -4,
+      "status": "down",
+      "stars_delta": 2180
     },
     {
       "rank": 14,
-      "full_name": "p-e-w/heretic",
-      "stars": 44658,
-      "stars_gained": 561,
-      "language": "Python",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "full_name": "Nutlope/hallmark",
+      "stars": 65167,
+      "stars_gained": 852,
+      "language": "CSS",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "social": [
         "hackernews",
         "reddit",
         "x"
       ],
-      "created_at": "2025-09-21T05:46:16Z",
-      "age_days": 436,
-      "score": 4687,
+      "created_at": "2026-04-27T20:47:10Z",
+      "age_days": 219,
+      "score": 4394,
       "suspect": false,
       "suspect_reasons": [],
       "rank_prev": null,
@@ -769,17 +778,18 @@
     },
     {
       "rank": 15,
-      "full_name": "indigo621/kerbal-mod-manager",
-      "stars": 1379,
-      "stars_gained": 584,
-      "language": "C#",
-      "description": "Free Windows mod manager for Kerbal Space Program and KSP 2 with one-click installs, dependency management and updates.",
+      "full_name": "thesysdev/openui",
+      "stars": 16224,
+      "stars_gained": 511,
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
       "social": [
+        "reddit",
         "x"
       ],
-      "created_at": "2026-11-29T10:10:16Z",
-      "age_days": 2,
-      "score": 4672,
+      "created_at": "2024-12-02T10:40:06Z",
+      "age_days": 730,
+      "score": 4090,
       "suspect": false,
       "suspect_reasons": [],
       "rank_prev": null,
@@ -789,17 +799,22 @@
     },
     {
       "rank": 16,
-      "full_name": "willowlab1083/roblox-enhanced-launcher",
-      "stars": 1395,
-      "stars_gained": 583,
-      "language": "C#",
-      "description": "Free open-source Roblox launcher for Windows with custom settings, game mods, Discord Rich Presence and more.",
-      "social": [],
-      "created_at": "2026-11-29T11:43:15Z",
-      "age_days": 2,
-      "score": 4664,
-      "suspect": false,
-      "suspect_reasons": [],
+      "full_name": "mxhm11cr/WSM",
+      "stars": 646,
+      "stars_gained": 633,
+      "language": "C++",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "social": [
+        "hackernews"
+      ],
+      "created_at": "2026-12-02T08:36:55Z",
+      "age_days": 0,
+      "score": 3798,
+      "suspect": true,
+      "suspect_reasons": [
+        "하루 증가분이 총 스타의 절반 이상",
+        "생성 0일 · 스타 646"
+      ],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
@@ -807,15 +822,17 @@
     },
     {
       "rank": 17,
-      "full_name": "rust923/windows-game-benchmark-frametime-analyzer",
-      "stars": 1383,
-      "stars_gained": 583,
-      "language": "C#",
-      "description": "Free Windows FPS counter, frametime analyzer, game benchmark and performance monitoring tool with in-game overlays.",
-      "social": [],
-      "created_at": "2026-11-29T11:06:58Z",
-      "age_days": 2,
-      "score": 4664,
+      "full_name": "erkamyaman/unslop-anything",
+      "stars": 2369,
+      "stars_gained": 528,
+      "language": "JavaScript",
+      "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+      "social": [
+        "x"
+      ],
+      "created_at": "2026-11-09T19:42:33Z",
+      "age_days": 23,
+      "score": 3774,
       "suspect": false,
       "suspect_reasons": [],
       "rank_prev": null,
@@ -825,15 +842,18 @@
     },
     {
       "rank": 18,
-      "full_name": "onyx-411/discord-rich-presence-windows",
-      "stars": 1302,
-      "stars_gained": 582,
+      "full_name": "firecrawl/firecrawl",
+      "stars": 215319,
+      "stars_gained": 862,
       "language": "TypeScript",
-      "description": "Free Windows desktop app to share browser activity, music, videos and games through Discord Rich Presence.",
-      "social": [],
-      "created_at": "2026-11-29T12:15:57Z",
-      "age_days": 2,
-      "score": 4656,
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "social": [
+        "reddit",
+        "x"
+      ],
+      "created_at": "2024-04-15T21:02:29Z",
+      "age_days": 961,
+      "score": 3593,
       "suspect": false,
       "suspect_reasons": [],
       "rank_prev": null,
@@ -843,15 +863,39 @@
     },
     {
       "rank": 19,
-      "full_name": "Glyph209/multiworld-game-randomizer-windows",
-      "stars": 1368,
-      "stars_gained": 582,
-      "language": "Python",
-      "description": "Free open-source multiworld game randomizer for Windows with multiplayer item sharing and cross-game adventures.",
+      "full_name": "PeakEconomicFetter/Filmora16-Ai-Editor-Plus",
+      "stars": 511,
+      "stars_gained": 432,
+      "language": "",
+      "description": "how to get Filmora 16 AI Video Editor",
       "social": [],
-      "created_at": "2026-11-29T10:36:46Z",
-      "age_days": 2,
-      "score": 4656,
+      "created_at": "2026-06-26T18:16:42Z",
+      "age_days": 159,
+      "score": 3456,
+      "suspect": false,
+      "suspect_reasons": [
+        "하루 증가분이 총 스타의 절반 이상"
+      ],
+      "rank_prev": null,
+      "rank_delta": null,
+      "status": "new",
+      "stars_delta": null
+    },
+    {
+      "rank": 20,
+      "full_name": "affaan-m/ECC",
+      "stars": 315260,
+      "stars_gained": 765,
+      "language": "JavaScript",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ],
+      "created_at": "2026-01-18T00:51:51Z",
+      "age_days": 318,
+      "score": 3432,
       "suspect": false,
       "suspect_reasons": [],
       "rank_prev": null,
@@ -860,42 +904,20 @@
       "stars_delta": null
     },
     {
-      "rank": 20,
-      "full_name": "pixel273594/dungeon-keeper-open-source-rts",
-      "stars": 1385,
-      "stars_gained": 581,
-      "language": "C",
-      "description": "Free open-source Dungeon Keeper remake and fan expansion with enhanced gameplay, modern graphics, multiplayer and mod support.",
-      "social": [],
-      "created_at": "2026-11-29T10:53:10Z",
-      "age_days": 2,
-      "score": 4650,
-      "suspect": false,
-      "suspect_reasons": [
-        "같은 증가분(+581) 리포 5개"
-      ],
-      "rank_prev": null,
-      "rank_delta": null,
-      "status": "new",
-      "stars_delta": null
-    },
-    {
       "rank": 21,
-      "full_name": "soren92/gta-classic-fixes-windows",
-      "stars": 1371,
-      "stars_gained": 581,
-      "language": "C++",
-      "description": "Free open-source GTA III, Vice City and San Andreas patch for Windows with stability fixes and compatibility improvements.",
+      "full_name": "VUILabsAI/Luna-Translator",
+      "stars": 2473,
+      "stars_gained": 603,
+      "language": "TypeScript",
+      "description": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
       "social": [
         "x"
       ],
-      "created_at": "2026-11-29T09:18:49Z",
-      "age_days": 2,
-      "score": 4650,
+      "created_at": "2026-10-28T09:55:27Z",
+      "age_days": 35,
+      "score": 3357,
       "suspect": false,
-      "suspect_reasons": [
-        "같은 증가분(+581) 리포 5개"
-      ],
+      "suspect_reasons": [],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
@@ -903,19 +925,19 @@
     },
     {
       "rank": 22,
-      "full_name": "Delta-0126/unity-game-modding-framework",
-      "stars": 1403,
-      "stars_gained": 581,
-      "language": "C#",
-      "description": "Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on Windows.",
-      "social": [],
-      "created_at": "2026-11-29T10:12:21Z",
-      "age_days": 2,
-      "score": 4648,
-      "suspect": false,
-      "suspect_reasons": [
-        "같은 증가분(+581) 리포 5개"
+      "full_name": "0kzh/glisse",
+      "stars": 1586,
+      "stars_gained": 411,
+      "language": "TypeScript",
+      "description": "iOS 26 Liquid Glass for the web",
+      "social": [
+        "x"
       ],
+      "created_at": "2026-10-23T18:55:21Z",
+      "age_days": 40,
+      "score": 3320,
+      "suspect": false,
+      "suspect_reasons": [],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
@@ -923,21 +945,20 @@
     },
     {
       "rank": 23,
-      "full_name": "xeno646/windows-game-shader-injector",
-      "stars": 1350,
-      "stars_gained": 581,
-      "language": "C++",
-      "description": "Free open-source Windows game shader injector for DirectX, OpenGL and Vulkan post-processing effects.",
+      "full_name": "zhouxiaoka/autoclip",
+      "stars": 20935,
+      "stars_gained": 774,
+      "language": "Python",
+      "description": "AutoClipï½The open-source OpusClip alternative â local-first AI clipping & MCP server, zero subscriptions. ä¸ä¸ªé¾æ¥ï¼ä¸é®åºçãå¼æº AI è§é¢åªè¾æ¡é¢å·¥å·ï¼å°æ­å®¢ãè®¿è°ãè¯¾ç¨ç­é¿è§é¢èªå¨åªæç­è§é¢ï¼çæå­å¹ãå°é¢ååå¸ææ¡ï¼ééæé³ãå°çº¢ä¹¦ãTikTokãReels ä¸ YouTube Shortsã",
       "social": [
+        "reddit",
         "x"
       ],
-      "created_at": "2026-11-29T09:29:25Z",
-      "age_days": 2,
-      "score": 4648,
+      "created_at": "2025-07-08T04:51:15Z",
+      "age_days": 512,
+      "score": 3275,
       "suspect": false,
-      "suspect_reasons": [
-        "같은 증가분(+581) 리포 5개"
-      ],
+      "suspect_reasons": [],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
@@ -945,19 +966,20 @@
     },
     {
       "rank": 24,
-      "full_name": "Nest5599/windows-pdf-editor",
-      "stars": 1372,
-      "stars_gained": 581,
+      "full_name": "XiaoYouChR/Ghost-Downloader-3",
+      "stars": 23467,
+      "stars_gained": 794,
       "language": "Python",
-      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, and rearrange PDF pages with an intuitive GUI.",
-      "social": [],
-      "created_at": "2026-11-29T09:07:47Z",
-      "age_days": 2,
-      "score": 4648,
-      "suspect": false,
-      "suspect_reasons": [
-        "같은 증가분(+581) 리포 5개"
+      "description": "The only downloader you need. ä¸è½½å¨çéå¤§æèã",
+      "social": [
+        "reddit",
+        "x"
       ],
+      "created_at": "2023-08-16T04:23:44Z",
+      "age_days": 1204,
+      "score": 3230,
+      "suspect": false,
+      "suspect_reasons": [],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
@@ -965,17 +987,19 @@
     },
     {
       "rank": 25,
-      "full_name": "nova3168-design/windows-gpu-frame-performance-monitor",
-      "stars": 1377,
-      "stars_gained": 580,
-      "language": "C++",
-      "description": "Free Windows GPU and FPS monitoring tool for real-time frame time, latency, CPU and GPU performance analysis.",
+      "full_name": "obra/superpowers",
+      "stars": 331360,
+      "stars_gained": 846,
+      "language": "Shell",
+      "description": "An agentic skills framework & software development methodology that works.",
       "social": [
+        "hackernews",
+        "reddit",
         "x"
       ],
-      "created_at": "2026-11-29T11:59:01Z",
-      "age_days": 2,
-      "score": 4642,
+      "created_at": "2025-10-09T19:45:18Z",
+      "age_days": 419,
+      "score": 3209,
       "suspect": false,
       "suspect_reasons": [],
       "rank_prev": null,
@@ -988,8 +1012,8 @@
     {
       "rank": 1,
       "full_name": "QuixiAI/nvdriver",
-      "stars": 3958,
-      "stars_gained": 3766,
+      "stars": 5606,
+      "stars_gained": 5363,
       "language": "Rust",
       "description": "",
       "social": [
@@ -997,62 +1021,40 @@
         "x"
       ],
       "created_at": "2026-11-27T20:42:34Z",
-      "age_days": 4,
-      "score": 45928,
+      "age_days": 5,
+      "score": 66438,
       "suspect": false,
       "suspect_reasons": [],
-      "rank_prev": 2,
-      "rank_delta": 1,
-      "status": "up",
-      "stars_delta": 2450
+      "rank_prev": 1,
+      "rank_delta": 0,
+      "status": "same",
+      "stars_delta": 1648
     },
     {
       "rank": 2,
       "full_name": "readmet3xt-lab/foxhound",
-      "stars": 2746,
-      "stars_gained": 2502,
+      "stars": 3243,
+      "stars_gained": 2983,
       "language": "Rust",
       "description": "VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title.",
       "social": [
         "x"
       ],
       "created_at": "2026-11-26T21:26:45Z",
-      "age_days": 5,
-      "score": 30847,
+      "age_days": 6,
+      "score": 37132,
       "suspect": false,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상"
-      ],
-      "rank_prev": 1,
-      "rank_delta": -1,
-      "status": "down",
-      "stars_delta": 1116
+      "suspect_reasons": [],
+      "rank_prev": 2,
+      "rank_delta": 0,
+      "status": "same",
+      "stars_delta": 497
     },
     {
       "rank": 3,
-      "full_name": "Xanerix/guoapp",
-      "stars": 4095,
-      "stars_gained": 1611,
-      "language": "Dart",
-      "description": "Flutter å¤ç«¯ç¬ç«å½±è§åºç¨",
-      "social": [
-        "x"
-      ],
-      "created_at": "2026-10-02T11:23:34Z",
-      "age_days": 60,
-      "score": 19849,
-      "suspect": false,
-      "suspect_reasons": [],
-      "rank_prev": 3,
-      "rank_delta": 0,
-      "status": "same",
-      "stars_delta": 661
-    },
-    {
-      "rank": 4,
       "full_name": "stablyai/orca",
-      "stars": 149324,
-      "stars_gained": 4307,
+      "stars": 151504,
+      "stars_gained": 6506,
       "language": "TypeScript",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "social": [
@@ -1060,127 +1062,104 @@
         "x"
       ],
       "created_at": "2026-03-17T03:28:57Z",
-      "age_days": 259,
-      "score": 17729,
+      "age_days": 260,
+      "score": 30632,
       "suspect": false,
       "suspect_reasons": [],
-      "rank_prev": 6,
-      "rank_delta": 2,
+      "rank_prev": 4,
+      "rank_delta": 1,
       "status": "up",
-      "stars_delta": 2130
+      "stars_delta": 2180
     },
     {
-      "rank": 5,
+      "rank": 4,
       "full_name": "erkamyaman/unslop-anything",
-      "stars": 1799,
-      "stars_gained": 1257,
+      "stars": 2369,
+      "stars_gained": 1793,
       "language": "JavaScript",
       "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
       "social": [
         "x"
       ],
       "created_at": "2026-11-09T19:42:33Z",
-      "age_days": 22,
-      "score": 15282,
+      "age_days": 23,
+      "score": 21980,
       "suspect": false,
       "suspect_reasons": [
         "하루 증가분이 총 스타의 절반 이상"
       ],
-      "rank_prev": 10,
-      "rank_delta": 5,
+      "rank_prev": 5,
+      "rank_delta": 1,
       "status": "up",
-      "stars_delta": 573
+      "stars_delta": 570
+    },
+    {
+      "rank": 5,
+      "full_name": "Xanerix/guoapp",
+      "stars": 4256,
+      "stars_gained": 1772,
+      "language": "Dart",
+      "description": "Flutter å¤ç«¯ç¬ç«å½±è§åºç¨",
+      "social": [
+        "x"
+      ],
+      "created_at": "2026-10-02T11:23:34Z",
+      "age_days": 61,
+      "score": 21904,
+      "suspect": false,
+      "suspect_reasons": [],
+      "rank_prev": 3,
+      "rank_delta": -2,
+      "status": "down",
+      "stars_delta": 161
     },
     {
       "rank": 6,
-      "full_name": "Nwflower/Reims-Go",
-      "stars": 1422,
-      "stars_gained": 1228,
-      "language": "Go",
-      "description": "Portable GPU-accelerated macOS VM launcher for Windows. å¨X86 Windows å¹³å°ä¸è¿è¡å¸¦å¾å½¢å éç macOS èææº",
-      "social": [
-        "x"
-      ],
-      "created_at": "2026-11-28T10:38:22Z",
-      "age_days": 3,
-      "score": 15060,
-      "suspect": false,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상"
-      ],
-      "rank_prev": 4,
-      "rank_delta": -2,
-      "status": "down",
-      "stars_delta": 404
-    },
-    {
-      "rank": 7,
-      "full_name": "biolend83/tubehaus",
-      "stars": 2194,
-      "stars_gained": 1209,
-      "language": "JavaScript",
-      "description": "A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
-      "social": [
-        "hackernews",
-        "x"
-      ],
-      "created_at": "2026-10-18T10:02:50Z",
-      "age_days": 44,
-      "score": 14671,
-      "suspect": false,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상"
-      ],
-      "rank_prev": null,
-      "rank_delta": null,
-      "status": "new",
-      "stars_delta": null
-    },
-    {
-      "rank": 8,
-      "full_name": "Dpro-at/Girru",
-      "stars": 1329,
-      "stars_gained": 1204,
-      "language": "TypeScript",
-      "description": "Open-source AI desktop assistant â run local or remote LLMs with privacy-first design and zero setup required.",
-      "social": [],
-      "created_at": "2025-05-30T09:49:47Z",
-      "age_days": 550,
-      "score": 14458,
-      "suspect": false,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상"
-      ],
-      "rank_prev": 9,
-      "rank_delta": 1,
-      "status": "up",
-      "stars_delta": 644
-    },
-    {
-      "rank": 9,
       "full_name": "elementalsouls/Claude-BugHunter",
-      "stars": 31595,
-      "stars_gained": 3126,
+      "stars": 33054,
+      "stars_gained": 4556,
       "language": "Python",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "social": [
         "x"
       ],
       "created_at": "2026-05-05T11:22:32Z",
-      "age_days": 210,
-      "score": 12240,
+      "age_days": 211,
+      "score": 19739,
       "suspect": false,
       "suspect_reasons": [],
-      "rank_prev": 14,
-      "rank_delta": 5,
+      "rank_prev": 9,
+      "rank_delta": 3,
       "status": "up",
-      "stars_delta": 1539
+      "stars_delta": 1459
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "full_name": "Nwflower/Reims-Go",
+      "stars": 1759,
+      "stars_gained": 1564,
+      "language": "Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. å¨X86 Windows å¹³å°ä¸è¿è¡å¸¦å¾å½¢å éç macOS èææº",
+      "social": [
+        "x"
+      ],
+      "created_at": "2026-11-28T10:38:22Z",
+      "age_days": 4,
+      "score": 19234,
+      "suspect": false,
+      "suspect_reasons": [
+        "하루 증가분이 총 스타의 절반 이상"
+      ],
+      "rank_prev": 6,
+      "rank_delta": -1,
+      "status": "down",
+      "stars_delta": 337
+    },
+    {
+      "rank": 8,
       "full_name": "BaaRai/ARTEX",
-      "stars": 28492,
-      "stars_gained": 2756,
+      "stars": 29896,
+      "stars_gained": 4160,
       "language": "Go",
       "description": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "social": [
@@ -1188,20 +1167,43 @@
         "x"
       ],
       "created_at": "2026-10-08T21:14:39Z",
-      "age_days": 54,
-      "score": 11156,
+      "age_days": 55,
+      "score": 19208,
       "suspect": false,
       "suspect_reasons": [],
-      "rank_prev": 22,
-      "rank_delta": 12,
+      "rank_prev": 10,
+      "rank_delta": 2,
       "status": "up",
-      "stars_delta": 1551
+      "stars_delta": 1404
     },
     {
-      "rank": 11,
+      "rank": 9,
+      "full_name": "biolend83/tubehaus",
+      "stars": 2471,
+      "stars_gained": 1486,
+      "language": "JavaScript",
+      "description": "A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
+      "social": [
+        "hackernews",
+        "x"
+      ],
+      "created_at": "2026-10-18T10:02:50Z",
+      "age_days": 45,
+      "score": 18121,
+      "suspect": false,
+      "suspect_reasons": [
+        "하루 증가분이 총 스타의 절반 이상"
+      ],
+      "rank_prev": 7,
+      "rank_delta": -2,
+      "status": "down",
+      "stars_delta": 277
+    },
+    {
+      "rank": 10,
       "full_name": "morluto/rea",
-      "stars": 486041,
-      "stars_gained": 2741,
+      "stars": 487277,
+      "stars_gained": 3977,
       "language": "TypeScript",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "social": [
@@ -1210,63 +1212,106 @@
         "x"
       ],
       "created_at": "2026-04-14T00:51:32Z",
-      "age_days": 231,
-      "score": 11051,
+      "age_days": 232,
+      "score": 17801,
       "suspect": false,
       "suspect_reasons": [],
-      "rank_prev": 16,
-      "rank_delta": 5,
+      "rank_prev": 11,
+      "rank_delta": 1,
       "status": "up",
-      "stars_delta": 1299
+      "stars_delta": 1236
     },
     {
-      "rank": 12,
-      "full_name": "nihui/h3-ncnn-vulkan",
-      "stars": 1179,
-      "stars_gained": 888,
-      "language": "C++",
-      "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
-      "social": [
-        "x"
-      ],
-      "created_at": "2026-11-19T07:55:11Z",
-      "age_days": 12,
-      "score": 10860,
+      "rank": 11,
+      "full_name": "lobomfz/VIctory-xmem",
+      "stars": 1496,
+      "stars_gained": 1379,
+      "language": "Rust",
+      "description": "",
+      "social": [],
+      "created_at": "2026-11-28T02:16:43Z",
+      "age_days": 4,
+      "score": 17470,
       "suspect": false,
       "suspect_reasons": [
         "하루 증가분이 총 스타의 절반 이상"
       ],
-      "rank_prev": 23,
-      "rank_delta": 11,
+      "rank_prev": 20,
+      "rank_delta": 9,
       "status": "up",
-      "stars_delta": 391
+      "stars_delta": 673
+    },
+    {
+      "rank": 12,
+      "full_name": "Dpro-at/Girru",
+      "stars": 1493,
+      "stars_gained": 1368,
+      "language": "TypeScript",
+      "description": "Open-source AI desktop assistant â run local or remote LLMs with privacy-first design and zero setup required.",
+      "social": [],
+      "created_at": "2025-05-30T09:49:47Z",
+      "age_days": 551,
+      "score": 16479,
+      "suspect": false,
+      "suspect_reasons": [
+        "하루 증가분이 총 스타의 절반 이상"
+      ],
+      "rank_prev": 8,
+      "rank_delta": -4,
+      "status": "down",
+      "stars_delta": 164
     },
     {
       "rank": 13,
-      "full_name": "gary23w/f-ck_data_brokers",
-      "stars": 3619,
-      "stars_gained": 1704,
+      "full_name": "baidu/Unlimited-SVG",
+      "stars": 1999,
+      "stars_gained": 1995,
       "language": "Python",
-      "description": "",
+      "description": "Unlimited SVG Works: Trace On â Projection of Visual Worlds into SVG-Anything",
       "social": [
         "hackernews",
         "x"
       ],
-      "created_at": "2026-11-26T17:53:07Z",
-      "age_days": 5,
-      "score": 9796,
+      "created_at": "2026-11-25T03:33:15Z",
+      "age_days": 7,
+      "score": 16240,
       "suspect": false,
-      "suspect_reasons": [],
-      "rank_prev": 8,
-      "rank_delta": -5,
-      "status": "down",
-      "stars_delta": 342
+      "suspect_reasons": [
+        "하루 증가분이 총 스타의 절반 이상"
+      ],
+      "rank_prev": 18,
+      "rank_delta": 5,
+      "status": "up",
+      "stars_delta": 787
     },
     {
       "rank": 14,
+      "full_name": "laravel/rust",
+      "stars": 1799,
+      "stars_gained": 1410,
+      "language": "Rust",
+      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
+      "social": [
+        "hackernews",
+        "x"
+      ],
+      "created_at": "2026-10-05T12:48:56Z",
+      "age_days": 58,
+      "score": 15256,
+      "suspect": false,
+      "suspect_reasons": [
+        "하루 증가분이 총 스타의 절반 이상"
+      ],
+      "rank_prev": null,
+      "rank_delta": null,
+      "status": "new",
+      "stars_delta": null
+    },
+    {
+      "rank": 15,
       "full_name": "tailscale/tailcat",
-      "stars": 11363,
-      "stars_gained": 876,
+      "stars": 11722,
+      "stars_gained": 1235,
       "language": "Go",
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "social": [
@@ -1275,8 +1320,73 @@
         "x"
       ],
       "created_at": "2024-10-29T17:21:12Z",
-      "age_days": 763,
-      "score": 9371,
+      "age_days": 764,
+      "score": 14966,
+      "suspect": false,
+      "suspect_reasons": [],
+      "rank_prev": 14,
+      "rank_delta": -1,
+      "status": "down",
+      "stars_delta": 359
+    },
+    {
+      "rank": 16,
+      "full_name": "gary23w/f-ck_data_brokers",
+      "stars": 4070,
+      "stars_gained": 2150,
+      "language": "Python",
+      "description": "",
+      "social": [
+        "hackernews",
+        "x"
+      ],
+      "created_at": "2026-11-26T17:53:07Z",
+      "age_days": 6,
+      "score": 13874,
+      "suspect": false,
+      "suspect_reasons": [],
+      "rank_prev": 13,
+      "rank_delta": -3,
+      "status": "down",
+      "stars_delta": 451
+    },
+    {
+      "rank": 17,
+      "full_name": "nihui/h3-ncnn-vulkan",
+      "stars": 1417,
+      "stars_gained": 1125,
+      "language": "C++",
+      "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
+      "social": [
+        "x"
+      ],
+      "created_at": "2026-11-19T07:55:11Z",
+      "age_days": 13,
+      "score": 13812,
+      "suspect": false,
+      "suspect_reasons": [
+        "하루 증가분이 총 스타의 절반 이상"
+      ],
+      "rank_prev": 12,
+      "rank_delta": -5,
+      "status": "down",
+      "stars_delta": 238
+    },
+    {
+      "rank": 18,
+      "full_name": "pingdotgg/t3code",
+      "stars": 87293,
+      "stars_gained": 3462,
+      "language": "TypeScript",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ],
+      "created_at": "2026-02-08T23:46:22Z",
+      "age_days": 297,
+      "score": 13810,
       "suspect": false,
       "suspect_reasons": [],
       "rank_prev": null,
@@ -1285,105 +1395,21 @@
       "stars_delta": null
     },
     {
-      "rank": 15,
-      "full_name": "elkar116/windows-gamepad-xinput-emulator",
-      "stars": 1398,
-      "stars_gained": 1021,
-      "language": "C#",
-      "description": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput.",
-      "social": [
-        "x"
-      ],
-      "created_at": "2026-11-29T10:57:52Z",
-      "age_days": 2,
-      "score": 9189,
-      "suspect": false,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상"
-      ],
-      "rank_prev": null,
-      "rank_delta": null,
-      "status": "new",
-      "stars_delta": null
-    },
-    {
-      "rank": 16,
-      "full_name": "Delta-0126/unity-game-modding-framework",
-      "stars": 1403,
-      "stars_gained": 1019,
-      "language": "C#",
-      "description": "Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on Windows.",
-      "social": [],
-      "created_at": "2026-11-29T10:12:21Z",
-      "age_days": 2,
-      "score": 9171,
-      "suspect": false,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상"
-      ],
-      "rank_prev": null,
-      "rank_delta": null,
-      "status": "new",
-      "stars_delta": null
-    },
-    {
-      "rank": 17,
-      "full_name": "Kite725/doom-engine-windows",
-      "stars": 1410,
-      "stars_gained": 1017,
-      "language": "C++",
-      "description": "Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support.",
-      "social": [],
-      "created_at": "2026-11-29T11:15:25Z",
-      "age_days": 2,
-      "score": 9155,
-      "suspect": false,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상"
-      ],
-      "rank_prev": null,
-      "rank_delta": null,
-      "status": "new",
-      "stars_delta": null
-    },
-    {
-      "rank": 18,
-      "full_name": "baidu/Unlimited-SVG",
-      "stars": 1212,
-      "stars_gained": 1217,
+      "rank": 19,
+      "full_name": "deepseek-ai/DeepInfer",
+      "stars": 27433,
+      "stars_gained": 988,
       "language": "Python",
-      "description": "Unlimited SVG Works: Trace On â Projection of Visual Worlds into SVG-Anything",
+      "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
       "social": [
         "hackernews",
         "x"
       ],
-      "created_at": "2026-11-25T03:33:15Z",
-      "age_days": 6,
-      "score": 9127,
+      "created_at": "2026-10-16T07:47:23Z",
+      "age_days": 47,
+      "score": 12165,
       "suspect": false,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상"
-      ],
-      "rank_prev": null,
-      "rank_delta": null,
-      "status": "new",
-      "stars_delta": null
-    },
-    {
-      "rank": 19,
-      "full_name": "Glyph209/multiworld-game-randomizer-windows",
-      "stars": 1368,
-      "stars_gained": 1013,
-      "language": "Python",
-      "description": "Free open-source multiworld game randomizer for Windows with multiplayer item sharing and cross-game adventures.",
-      "social": [],
-      "created_at": "2026-11-29T10:36:46Z",
-      "age_days": 2,
-      "score": 9117,
-      "suspect": false,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상"
-      ],
+      "suspect_reasons": [],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
@@ -1391,20 +1417,20 @@
     },
     {
       "rank": 20,
-      "full_name": "lobomfz/VIctory-xmem",
-      "stars": 823,
-      "stars_gained": 744,
-      "language": "Rust",
-      "description": "",
-      "social": [],
-      "created_at": "2026-11-28T02:16:43Z",
-      "age_days": 3,
-      "score": 9113,
-      "suspect": true,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상",
-        "생성 3일 · 스타 823"
+      "full_name": "janestreet/agent_skills",
+      "stars": 14129,
+      "stars_gained": 1843,
+      "language": "",
+      "description": "Agent skills",
+      "social": [
+        "hackernews",
+        "x"
       ],
+      "created_at": "2026-11-03T16:50:21Z",
+      "age_days": 29,
+      "score": 11963,
+      "suspect": false,
+      "suspect_reasons": [],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
@@ -1412,19 +1438,21 @@
     },
     {
       "rank": 21,
-      "full_name": "Nest5599/windows-pdf-editor",
-      "stars": 1372,
-      "stars_gained": 1012,
-      "language": "Python",
-      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, and rearrange PDF pages with an intuitive GUI.",
-      "social": [],
-      "created_at": "2026-11-29T09:07:47Z",
-      "age_days": 2,
-      "score": 9108,
-      "suspect": false,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상"
+      "full_name": "Nutlope/hallmark",
+      "stars": 65167,
+      "stars_gained": 2257,
+      "language": "CSS",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
       ],
+      "created_at": "2026-04-27T20:47:10Z",
+      "age_days": 219,
+      "score": 11335,
+      "suspect": false,
+      "suspect_reasons": [],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
@@ -1432,17 +1460,17 @@
     },
     {
       "rank": 22,
-      "full_name": "rowanbyte83/windows-volume-mixer",
-      "stars": 1381,
-      "stars_gained": 1010,
-      "language": "C#",
-      "description": "Free Windows volume mixer to control app audio, manage playback devices, and customize sound settings.",
+      "full_name": "0kzh/glisse",
+      "stars": 1586,
+      "stars_gained": 929,
+      "language": "TypeScript",
+      "description": "iOS 26 Liquid Glass for the web",
       "social": [
         "x"
       ],
-      "created_at": "2026-11-29T12:01:56Z",
-      "age_days": 2,
-      "score": 9090,
+      "created_at": "2026-10-23T18:55:21Z",
+      "age_days": 40,
+      "score": 11286,
       "suspect": false,
       "suspect_reasons": [
         "하루 증가분이 총 스타의 절반 이상"
@@ -1454,19 +1482,21 @@
     },
     {
       "rank": 23,
-      "full_name": "pixel273594/dungeon-keeper-open-source-rts",
-      "stars": 1385,
-      "stars_gained": 1009,
-      "language": "C",
-      "description": "Free open-source Dungeon Keeper remake and fan expansion with enhanced gameplay, modern graphics, multiplayer and mod support.",
-      "social": [],
-      "created_at": "2026-11-29T10:53:10Z",
-      "age_days": 2,
-      "score": 9083,
-      "suspect": false,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상"
+      "full_name": "affaan-m/ECC",
+      "stars": 315260,
+      "stars_gained": 2316,
+      "language": "JavaScript",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
       ],
+      "created_at": "2026-01-18T00:51:51Z",
+      "age_days": 318,
+      "score": 11197,
+      "suspect": false,
+      "suspect_reasons": [],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
@@ -1474,19 +1504,19 @@
     },
     {
       "rank": 24,
-      "full_name": "Luna44493/dwarf-fortress-tools",
-      "stars": 1380,
-      "stars_gained": 1008,
-      "language": "C++",
-      "description": "Free open-source Dwarf Fortress toolkit for Windows with memory access, game automation, plugins, mods, and utility scripts.",
-      "social": [],
-      "created_at": "2026-11-29T10:08:11Z",
-      "age_days": 2,
-      "score": 9074,
-      "suspect": false,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상"
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "stars": 36931,
+      "stars_gained": 2360,
+      "language": "Dart",
+      "description": "dsh-go â DeepSeek Harness è£è¿å£è¢ï¼ææºæ¬æºè¿è¡ï¼ä¹è½é¥æ§ä½ ççµèã",
+      "social": [
+        "x"
       ],
+      "created_at": "2026-10-25T08:09:52Z",
+      "age_days": 38,
+      "score": 11011,
+      "suspect": false,
+      "suspect_reasons": [],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
@@ -1494,160 +1524,152 @@
     },
     {
       "rank": 25,
-      "full_name": "willowlab1083/roblox-enhanced-launcher",
-      "stars": 1395,
-      "stars_gained": 1007,
-      "language": "C#",
-      "description": "Free open-source Roblox launcher for Windows with custom settings, game mods, Discord Rich Presence and more.",
-      "social": [],
-      "created_at": "2026-11-29T11:43:15Z",
-      "age_days": 2,
-      "score": 9063,
-      "suspect": false,
-      "suspect_reasons": [
-        "하루 증가분이 총 스타의 절반 이상"
+      "full_name": "EL4CTEO/blender-skills",
+      "stars": 4420,
+      "stars_gained": 1160,
+      "language": "Python",
+      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "social": [
+        "x"
       ],
+      "created_at": "2026-10-14T19:08:14Z",
+      "age_days": 49,
+      "score": 10894,
+      "suspect": false,
+      "suspect_reasons": [],
       "rank_prev": null,
       "rank_delta": null,
       "status": "new",
       "stars_delta": null
     }
   ],
-  "daily_suspect_count": 1,
-  "daily_clean_count": 24,
-  "weekly_suspect_count": 1,
-  "weekly_clean_count": 24,
+  "daily_suspect_count": 2,
+  "daily_clean_count": 23,
+  "weekly_suspect_count": 0,
+  "weekly_clean_count": 25,
   "note": "weekly는 주 시작 직후에는 daily와 거의 동일하다. suspect=true 항목은 스타 농장 스팸 의심이니 리포트에서 제외하거나 따로 표시할 것.",
-  "prev_generated_at_kst": "2026-12-01 08:50:00",
+  "prev_generated_at_kst": "2026-12-02 08:50:01",
   "daily_dropped": [
     {
-      "full_name": "gary23w/f-ck_data_brokers",
+      "full_name": "readmet3xt-lab/foxhound",
       "rank_prev": 2
     },
     {
-      "full_name": "Nwflower/Reims-Go",
+      "full_name": "Alishahryar1/free-claude-code",
+      "rank_prev": 4
+    },
+    {
+      "full_name": "janestreet/agent_skills",
       "rank_prev": 5
     },
     {
-      "full_name": "CloakHQ/CloakBrowser",
+      "full_name": "biolend83/tubehaus",
       "rank_prev": 6
     },
     {
-      "full_name": "huaotem-bot/GeZi-downloader",
+      "full_name": "Xanerix/guoapp",
       "rank_prev": 7
     },
     {
-      "full_name": "melnkakis/openchaos",
-      "rank_prev": 9
-    },
-    {
-      "full_name": "erkamyaman/unslop-anything",
+      "full_name": "Dpro-at/Girru",
       "rank_prev": 10
     },
     {
-      "full_name": "Koimsurai/Arke",
+      "full_name": "elkar116/windows-gamepad-xinput-emulator",
       "rank_prev": 11
     },
     {
-      "full_name": "embire2/openwebpbx",
+      "full_name": "Rust517-hash/discord-client-customizer",
       "rank_prev": 12
     },
     {
-      "full_name": "trustno1-coder/VIctory-NVIDIA",
+      "full_name": "Luna44493/dwarf-fortress-tools",
       "rank_prev": 13
     },
     {
-      "full_name": "Reukix/Reloc",
+      "full_name": "p-e-w/heretic",
+      "rank_prev": 14
+    },
+    {
+      "full_name": "indigo621/kerbal-mod-manager",
       "rank_prev": 15
     },
     {
-      "full_name": "lefttosolve2/open-math-agents",
+      "full_name": "willowlab1083/roblox-enhanced-launcher",
       "rank_prev": 16
     },
     {
-      "full_name": "nihui/h3-ncnn-vulkan",
+      "full_name": "rust923/windows-game-benchmark-frametime-analyzer",
       "rank_prev": 17
     },
     {
-      "full_name": "clipy-recorder/clipy",
+      "full_name": "onyx-411/discord-rich-presence-windows",
+      "rank_prev": 18
+    },
+    {
+      "full_name": "Glyph209/multiworld-game-randomizer-windows",
       "rank_prev": 19
     },
     {
-      "full_name": "Red2076-arch/waifu2x-image-upscaler-windows",
+      "full_name": "pixel273594/dungeon-keeper-open-source-rts",
       "rank_prev": 20
     },
     {
-      "full_name": "gokayfem/glsl-studies",
+      "full_name": "soren92/gta-classic-fixes-windows",
       "rank_prev": 21
     },
     {
-      "full_name": "leaf7684/windows-modern-media-player",
+      "full_name": "Delta-0126/unity-game-modding-framework",
       "rank_prev": 22
     },
     {
-      "full_name": "tailscale/tailcat",
+      "full_name": "xeno646/windows-game-shader-injector",
       "rank_prev": 23
     },
     {
-      "full_name": "xuchonglang/investing-for-beginners",
+      "full_name": "Nest5599/windows-pdf-editor",
       "rank_prev": 24
     },
     {
-      "full_name": "DietrichGebert/ponytail",
+      "full_name": "nova3168-design/windows-gpu-frame-performance-monitor",
       "rank_prev": 25
     }
   ],
   "weekly_dropped": [
     {
-      "full_name": "melnkakis/openchaos",
-      "rank_prev": 5
-    },
-    {
-      "full_name": "embire2/openwebpbx",
-      "rank_prev": 7
-    },
-    {
-      "full_name": "trustno1-coder/VIctory-NVIDIA",
-      "rank_prev": 11
-    },
-    {
-      "full_name": "Red2076-arch/waifu2x-image-upscaler-windows",
-      "rank_prev": 12
-    },
-    {
-      "full_name": "leaf7684/windows-modern-media-player",
-      "rank_prev": 13
-    },
-    {
-      "full_name": "Ash793318/windows-hardware-monitor",
+      "full_name": "elkar116/windows-gamepad-xinput-emulator",
       "rank_prev": 15
     },
     {
-      "full_name": "Loris-593/notebook-fan-control-windows",
+      "full_name": "Delta-0126/unity-game-modding-framework",
+      "rank_prev": 16
+    },
+    {
+      "full_name": "Kite725/doom-engine-windows",
       "rank_prev": 17
     },
     {
-      "full_name": "aicodeking/leanrea",
-      "rank_prev": 18
-    },
-    {
-      "full_name": "nocta1554/windows-video-downloader-gui",
+      "full_name": "Glyph209/multiworld-game-randomizer-windows",
       "rank_prev": 19
     },
     {
-      "full_name": "flint63-code/gitdesk-windows",
-      "rank_prev": 20
-    },
-    {
-      "full_name": "CloakHQ/CloakBrowser",
+      "full_name": "Nest5599/windows-pdf-editor",
       "rank_prev": 21
     },
     {
-      "full_name": "huaotem-bot/GeZi-downloader",
+      "full_name": "rowanbyte83/windows-volume-mixer",
+      "rank_prev": 22
+    },
+    {
+      "full_name": "pixel273594/dungeon-keeper-open-source-rts",
+      "rank_prev": 23
+    },
+    {
+      "full_name": "Luna44493/dwarf-fortress-tools",
       "rank_prev": 24
     },
     {
-      "full_name": "pingdotgg/t3code",
+      "full_name": "willowlab1083/roblox-enhanced-launcher",
       "rank_prev": 25
     }
   ]
